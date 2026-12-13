@@ -1,2 +1,3 @@
 # robot-cts-source-content-sub-target
-Robot CTS GitHub connector fixtures
+
+Submodule target of github/09.source_code_content/06.submodule. Never crawled.
